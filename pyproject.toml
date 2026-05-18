@@ -1,0 +1,11 @@
+[project]
+name = "hw4"
+version = "0.1.0"
+description = "Systems Biology HW4"
+requires-python = ">=3.10"
+dependencies = [
+    "jupyter",
+    "matplotlib",
+    "numpy",
+    "scipy",
+]
